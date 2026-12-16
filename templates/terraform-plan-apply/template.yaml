@@ -132,7 +132,7 @@ stages:
               TF_VARS: ${{parameters.TF_VARS}}
 
 #
-# APPLY
+# APPLY #
 #
   - stage: ${{parameters.ENVIRONMENT}}_apply_${{parameters.FULL_DOMAIN_NAME}}
     displayName: 🚀 ${{parameters.ENVIRONMENT}}_apply_${{parameters.FULL_DOMAIN_NAME}}
